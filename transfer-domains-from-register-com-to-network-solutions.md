@@ -11,6 +11,8 @@ If you get the first type of auth code, the failure message from Network Solutio
 
 * `"The transfer request was unsuccessful because the Authorization Code submitted was invalid."`  
 
-Using the register.com web site to generate auth codes will just generate more auth codes that don't result in a domain transfer.
+Using the register.com web site to generate auth codes will just generate more auth codes that don't result in a domain transfer.  You must call and ask for simplified auth codes.
+
+The relevant twitter accounts are https://twitter.com/netsolcares and https://twitter.com/Register_com.  If you have an open issue with register.com and mention it to their twitter account the result is that you get an email from register.com support instructing you to call them.
 
 This was true as of August of 2012.
