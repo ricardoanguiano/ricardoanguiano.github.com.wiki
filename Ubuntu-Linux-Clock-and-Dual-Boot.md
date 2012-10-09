@@ -4,7 +4,7 @@ From [Ubuntu Time](https://help.ubuntu.com/community/UbuntuTime):
 
 Most operating systems (Linux/Unix/Mac) store the time on the hardware clock as UTC by default, though some systems (notably Microsoft Windows) store the time on the hardware clock as the _local_ time. This causes problems in a dual boot system if both systems view the hardware clock differently. **Changing Linux to use local time is easier and more reliable than changing Windows to use UTC, so dual-boot Linux/Windows systems tend to use local time.**
 
-# Make Linux use 'Local' time
+# Make Linux use _Local_ time
 
 To tell your Ubuntu system that the hardware clock is set to _local_ time, edit `/etc/default/rcS` and change `UTC=yes` to `UTC=no`:
 
