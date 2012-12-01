@@ -6,4 +6,6 @@ Dell idle	     0.32	          34
 Dell 100% CPU        0.45	          49
 Pandaboard idle	     0.06	          3
 Pandaboard 100% CPU  0.09	          5
+2012 Fridge Idle     0.09	          3
+2012 Fridge 100%     1.06	          68
 ==================== ==================== ====================
