@@ -1,3 +1,4 @@
+<pre>
 $ openssl speed
 Doing md4 for 3s on 16 size blocks: 18100438 md4's in 2.99s
 Doing md4 for 3s on 64 size blocks: 13650103 md4's in 3.00s
@@ -264,3 +265,4 @@ dsa 2048 bits 0.000332s 0.000398s   3010.0   2513.2
  283 bit ecdh (nistb283)   0.0005s   1837.0
  409 bit ecdh (nistb409)   0.0010s   1017.3
  571 bit ecdh (nistb571)   0.0023s    425.6
+</pre>
