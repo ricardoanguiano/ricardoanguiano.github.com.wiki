@@ -32,5 +32,5 @@ FILE:file.txt
 </pre>
 
 ### Sample Client Activity
-1. Visit https://example.com:9090/file.txt
-2. See secret in your browser after https request.
+1. Visit https://example.com:9090/file.txt (or wherever your temporary https server is listening).
+2. See file.txt in your browser after https request.
