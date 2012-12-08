@@ -4,7 +4,7 @@ You need to quickly setup an ssl server to share a file over https.
 
 ### Solution
 
-Use the `openssl s_sserver` feature.
+Use `openssl s_sserver`.
 
 ### Details
 
