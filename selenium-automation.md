@@ -5,7 +5,7 @@ buried downloads or entering data into a series of forms.
 
 ### Solution
 
-Use [selenium](http://seleniumhq.org//), the browser automation
+Use [selenium](http://seleniumhq.org/), the browser automation
 Firefox plugin.
 
 ### Details
