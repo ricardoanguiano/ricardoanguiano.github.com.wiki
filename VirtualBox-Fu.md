@@ -40,5 +40,8 @@ The virtualbox documentation has a dire but vague warning about data corruption,
 
 In other words, do not run the os you are already running again in a VM.  This is a bad idea.  See also the humorous [Xzibit Yo Dog Meme](http://knowyourmeme.com/memes/xzibit-yo-dawg).
 
+# Partitions vs Full Disks
+Isn't there a way to only expose the other, non-host partitions?  Supposedly, but I couldn't get the ``-partitions`` flag to do the right thing.  The commands with that flag and partition number argument still created raw vmdk files that still exposed the entire drive.
+
 # Source
 [VirtualBox Manual, Raw Disk Commands](http://www.virtualbox.org/manual/ch09.html#rawdisk)
