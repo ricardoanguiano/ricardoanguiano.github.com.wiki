@@ -1,19 +1,19 @@
-==================== ==================== ====================
-System               Amp                  Watt
-==================== ==================== ====================
-Dell halted          0.28	          31
-Dell idle	     0.32	          34
-Dell 100% CPU        0.45	          49
-Pandaboard idle	     0.06	          3
-Pandaboard 100% CPU  0.09	          5
-2012 Fridge Idle     0.09	          3
-2012 Fridge 100%     1.06	          68
-Dell U2711 Power Sav 0.02                 1
-Dell U2711 White Scr 0.88                 104
-Dell U2711 Black Scr 0.82                 95
-SuperMicro Off       --                   3
-SuperMicro Idle      1.24                 141
-SuperMicro 100% CPU  1.80                 211
-SuperMicro No GPU Idle      1.24                 141
-SuperMicro No GPU 100% CPU  1.80                 211
+========================== ==================== ====================
+System                     Amp                  Watt
+========================== ==================== ====================
+Dell halted                0.28	                31
+Dell idle	           0.32	                34
+Dell 100% CPU              0.45	                49
+Pandaboard idle	           0.06	                3
+Pandaboard 100% CPU        0.09	                5
+2012 Fridge Idle           0.09	                3
+2012 Fridge 100%           1.06	                68
+Dell U2711 Power Sav       0.02                 1
+Dell U2711 White Scr       0.88                 104
+Dell U2711 Black Scr       0.82                 95
+SuperMicro Off             --                   3
+SuperMicro Idle            1.24                 141
+SuperMicro 100% CPU        1.80                 211
+SuperMicro No GPU Idle     --                   63
+SuperMicro No GPU 100% CPU --                   137
 ========================== ==================== ====================
