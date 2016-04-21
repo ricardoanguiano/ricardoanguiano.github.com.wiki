@@ -1,0 +1,270 @@
+#+BEGIN_EXAMPLE
+ricardo@minnow1604:~$ openssl speed
+Doing md4 for 3s on 16 size blocks: 2235109 md4's in 3.00s
+Doing md4 for 3s on 64 size blocks: 1946268 md4's in 2.99s
+Doing md4 for 3s on 256 size blocks: 1379278 md4's in 3.00s
+Doing md4 for 3s on 1024 size blocks: 633451 md4's in 3.00s
+Doing md4 for 3s on 8192 size blocks: 105474 md4's in 3.01s
+Doing md5 for 3s on 16 size blocks: 1781407 md5's in 2.99s
+Doing md5 for 3s on 64 size blocks: 1527209 md5's in 3.00s
+Doing md5 for 3s on 256 size blocks: 1044163 md5's in 3.01s
+Doing md5 for 3s on 1024 size blocks: 461543 md5's in 2.99s
+Doing md5 for 3s on 8192 size blocks: 74790 md5's in 3.00s
+Doing hmac(md5) for 3s on 16 size blocks: 1787533 hmac(md5)'s in 3.00s
+Doing hmac(md5) for 3s on 64 size blocks: 1510198 hmac(md5)'s in 3.01s
+Doing hmac(md5) for 3s on 256 size blocks: 1040174 hmac(md5)'s in 3.00s
+Doing hmac(md5) for 3s on 1024 size blocks: 461959 hmac(md5)'s in 3.00s
+Doing hmac(md5) for 3s on 8192 size blocks: 74859 hmac(md5)'s in 3.00s
+Doing sha1 for 3s on 16 size blocks: 1931302 sha1's in 3.00s
+Doing sha1 for 3s on 64 size blocks: 1500551 sha1's in 3.00s
+Doing sha1 for 3s on 256 size blocks: 897028 sha1's in 3.00s
+Doing sha1 for 3s on 1024 size blocks: 343534 sha1's in 3.00s
+Doing sha1 for 3s on 8192 size blocks: 51030 sha1's in 3.00s
+Doing sha256 for 3s on 16 size blocks: 2333190 sha256's in 3.00s
+Doing sha256 for 3s on 64 size blocks: 1308557 sha256's in 3.00s
+Doing sha256 for 3s on 256 size blocks: 570007 sha256's in 3.00s
+Doing sha256 for 3s on 1024 size blocks: 175638 sha256's in 3.00s
+Doing sha256 for 3s on 8192 size blocks: 23540 sha256's in 3.00s
+Doing sha512 for 3s on 16 size blocks: 1473133 sha512's in 3.01s
+Doing sha512 for 3s on 64 size blocks: 1472144 sha512's in 3.00s
+Doing sha512 for 3s on 256 size blocks: 559022 sha512's in 3.00s
+Doing sha512 for 3s on 1024 size blocks: 195594 sha512's in 3.01s
+Doing sha512 for 3s on 8192 size blocks: 27707 sha512's in 3.00s
+Doing whirlpool for 3s on 16 size blocks: 1226793 whirlpool's in 3.00s
+Doing whirlpool for 3s on 64 size blocks: 689402 whirlpool's in 3.00s
+Doing whirlpool for 3s on 256 size blocks: 300468 whirlpool's in 3.00s
+Doing whirlpool for 3s on 1024 size blocks: 92497 whirlpool's in 3.01s
+Doing whirlpool for 3s on 8192 size blocks: 12394 whirlpool's in 3.00s
+Doing rmd160 for 3s on 16 size blocks: 1490388 rmd160's in 3.00s
+Doing rmd160 for 3s on 64 size blocks: 1017821 rmd160's in 3.01s
+Doing rmd160 for 3s on 256 size blocks: 523633 rmd160's in 3.00s
+Doing rmd160 for 3s on 1024 size blocks: 178243 rmd160's in 3.00s
+Doing rmd160 for 3s on 8192 size blocks: 24962 rmd160's in 3.00s
+Doing rc4 for 3s on 16 size blocks: 16715005 rc4's in 3.00s
+Doing rc4 for 3s on 64 size blocks: 7031401 rc4's in 3.00s
+Doing rc4 for 3s on 256 size blocks: 2192932 rc4's in 3.00s
+Doing rc4 for 3s on 1024 size blocks: 587728 rc4's in 3.01s
+Doing rc4 for 3s on 8192 size blocks: 75073 rc4's in 3.00s
+Doing des cbc for 3s on 16 size blocks: 3939003 des cbc's in 3.00s
+Doing des cbc for 3s on 64 size blocks: 1042726 des cbc's in 3.00s
+Doing des cbc for 3s on 256 size blocks: 265693 des cbc's in 3.01s
+Doing des cbc for 3s on 1024 size blocks: 66741 des cbc's in 3.00s
+Doing des cbc for 3s on 8192 size blocks: 8353 des cbc's in 3.00s
+Doing des ede3 for 3s on 16 size blocks: 1547071 des ede3's in 3.00s
+Doing des ede3 for 3s on 64 size blocks: 395243 des ede3's in 3.00s
+Doing des ede3 for 3s on 256 size blocks: 99497 des ede3's in 3.01s
+Doing des ede3 for 3s on 1024 size blocks: 24913 des ede3's in 3.00s
+Doing des ede3 for 3s on 8192 size blocks: 3115 des ede3's in 3.00s
+Doing aes-128 cbc for 3s on 16 size blocks: 4015478 aes-128 cbc's in 3.01s
+Doing aes-128 cbc for 3s on 64 size blocks: 1123385 aes-128 cbc's in 3.00s
+Doing aes-128 cbc for 3s on 256 size blocks: 291777 aes-128 cbc's in 3.00s
+Doing aes-128 cbc for 3s on 1024 size blocks: 73657 aes-128 cbc's in 3.00s
+Doing aes-128 cbc for 3s on 8192 size blocks: 9235 aes-128 cbc's in 3.00s
+Doing aes-192 cbc for 3s on 16 size blocks: 3421282 aes-192 cbc's in 3.01s
+Doing aes-192 cbc for 3s on 64 size blocks: 940865 aes-192 cbc's in 3.00s
+Doing aes-192 cbc for 3s on 256 size blocks: 242838 aes-192 cbc's in 3.00s
+Doing aes-192 cbc for 3s on 1024 size blocks: 61227 aes-192 cbc's in 3.01s
+Doing aes-192 cbc for 3s on 8192 size blocks: 7671 aes-192 cbc's in 3.00s
+Doing aes-256 cbc for 3s on 16 size blocks: 2953457 aes-256 cbc's in 3.00s
+Doing aes-256 cbc for 3s on 64 size blocks: 804874 aes-256 cbc's in 3.00s
+Doing aes-256 cbc for 3s on 256 size blocks: 207695 aes-256 cbc's in 3.00s
+Doing aes-256 cbc for 3s on 1024 size blocks: 52346 aes-256 cbc's in 3.01s
+Doing aes-256 cbc for 3s on 8192 size blocks: 6559 aes-256 cbc's in 3.00s
+Doing aes-128 ige for 3s on 16 size blocks: 4114832 aes-128 ige's in 3.00s
+Doing aes-128 ige for 3s on 64 size blocks: 1102417 aes-128 ige's in 3.01s
+Doing aes-128 ige for 3s on 256 size blocks: 281294 aes-128 ige's in 3.00s
+Doing aes-128 ige for 3s on 1024 size blocks: 70681 aes-128 ige's in 3.00s
+Doing aes-128 ige for 3s on 8192 size blocks: 8847 aes-128 ige's in 3.00s
+Doing aes-192 ige for 3s on 16 size blocks: 3491630 aes-192 ige's in 3.01s
+Doing aes-192 ige for 3s on 64 size blocks: 926110 aes-192 ige's in 3.00s
+Doing aes-192 ige for 3s on 256 size blocks: 235536 aes-192 ige's in 3.00s
+Doing aes-192 ige for 3s on 1024 size blocks: 59123 aes-192 ige's in 3.01s
+Doing aes-192 ige for 3s on 8192 size blocks: 7401 aes-192 ige's in 3.00s
+Doing aes-256 ige for 3s on 16 size blocks: 3008125 aes-256 ige's in 3.00s
+Doing aes-256 ige for 3s on 64 size blocks: 791744 aes-256 ige's in 3.00s
+Doing aes-256 ige for 3s on 256 size blocks: 202164 aes-256 ige's in 3.00s
+Doing aes-256 ige for 3s on 1024 size blocks: 50810 aes-256 ige's in 3.01s
+Doing aes-256 ige for 3s on 8192 size blocks: 6361 aes-256 ige's in 3.00s
+Doing ghash for 3s on 16 size blocks: 28279003 ghash's in 3.00s
+Doing ghash for 3s on 64 size blocks: 13893250 ghash's in 3.00s
+Doing ghash for 3s on 256 size blocks: 4741245 ghash's in 3.00s
+Doing ghash for 3s on 1024 size blocks: 1304436 ghash's in 3.01s
+Doing ghash for 3s on 8192 size blocks: 168484 ghash's in 3.00s
+Doing camellia-128 cbc for 3s on 16 size blocks: 4140632 camellia-128 cbc's in 3.00s
+Doing camellia-128 cbc for 3s on 64 size blocks: 1849425 camellia-128 cbc's in 3.00s
+Doing camellia-128 cbc for 3s on 256 size blocks: 574371 camellia-128 cbc's in 3.01s
+Doing camellia-128 cbc for 3s on 1024 size blocks: 153086 camellia-128 cbc's in 3.00s
+Doing camellia-128 cbc for 3s on 8192 size blocks: 19506 camellia-128 cbc's in 3.00s
+Doing camellia-192 cbc for 3s on 16 size blocks: 3658040 camellia-192 cbc's in 3.00s
+Doing camellia-192 cbc for 3s on 64 size blocks: 1489236 camellia-192 cbc's in 3.01s
+Doing camellia-192 cbc for 3s on 256 size blocks: 444249 camellia-192 cbc's in 3.00s
+Doing camellia-192 cbc for 3s on 1024 size blocks: 116633 camellia-192 cbc's in 3.00s
+Doing camellia-192 cbc for 3s on 8192 size blocks: 14797 camellia-192 cbc's in 3.00s
+Doing camellia-256 cbc for 3s on 16 size blocks: 3656419 camellia-256 cbc's in 3.00s
+Doing camellia-256 cbc for 3s on 64 size blocks: 1489099 camellia-256 cbc's in 3.01s
+Doing camellia-256 cbc for 3s on 256 size blocks: 444226 camellia-256 cbc's in 3.00s
+Doing camellia-256 cbc for 3s on 1024 size blocks: 116677 camellia-256 cbc's in 3.00s
+Doing camellia-256 cbc for 3s on 8192 size blocks: 14799 camellia-256 cbc's in 3.01s
+Doing seed cbc for 3s on 16 size blocks: 4838609 seed cbc's in 3.00s
+Doing seed cbc for 3s on 64 size blocks: 1306789 seed cbc's in 3.00s
+Doing seed cbc for 3s on 256 size blocks: 333301 seed cbc's in 3.00s
+Doing seed cbc for 3s on 1024 size blocks: 83808 seed cbc's in 3.00s
+Doing seed cbc for 3s on 8192 size blocks: 10491 seed cbc's in 3.01s
+Doing rc2 cbc for 3s on 16 size blocks: 2731631 rc2 cbc's in 3.00s
+Doing rc2 cbc for 3s on 64 size blocks: 725357 rc2 cbc's in 3.00s
+Doing rc2 cbc for 3s on 256 size blocks: 183965 rc2 cbc's in 3.00s
+Doing rc2 cbc for 3s on 1024 size blocks: 46155 rc2 cbc's in 3.00s
+Doing rc2 cbc for 3s on 8192 size blocks: 5776 rc2 cbc's in 3.01s
+Doing blowfish cbc for 3s on 16 size blocks: 7271160 blowfish cbc's in 3.00s
+Doing blowfish cbc for 3s on 64 size blocks: 2061031 blowfish cbc's in 3.00s
+Doing blowfish cbc for 3s on 256 size blocks: 532128 blowfish cbc's in 3.00s
+Doing blowfish cbc for 3s on 1024 size blocks: 134195 blowfish cbc's in 3.00s
+Doing blowfish cbc for 3s on 8192 size blocks: 16843 blowfish cbc's in 3.00s
+Doing cast cbc for 3s on 16 size blocks: 6511420 cast cbc's in 3.00s
+Doing cast cbc for 3s on 64 size blocks: 1830930 cast cbc's in 3.00s
+Doing cast cbc for 3s on 256 size blocks: 475296 cast cbc's in 3.00s
+Doing cast cbc for 3s on 1024 size blocks: 119909 cast cbc's in 3.00s
+Doing cast cbc for 3s on 8192 size blocks: 15031 cast cbc's in 3.01s
+Doing 512 bit private rsa's for 10s: 28554 512 bit private RSA's in 10.01s
+Doing 512 bit public rsa's for 10s: 379097 512 bit public RSA's in 10.01s
+Doing 1024 bit private rsa's for 10s: 8447 1024 bit private RSA's in 10.01s
+Doing 1024 bit public rsa's for 10s: 132418 1024 bit public RSA's in 10.01s
+Doing 2048 bit private rsa's for 10s: 1144 2048 bit private RSA's in 10.01s
+Doing 2048 bit public rsa's for 10s: 38868 2048 bit public RSA's in 10.01s
+Doing 4096 bit private rsa's for 10s: 158 4096 bit private RSA's in 10.03s
+Doing 4096 bit public rsa's for 10s: 10345 4096 bit public RSA's in 10.00s
+Doing 512 bit sign dsa's for 10s: 31967 512 bit DSA signs in 10.01s
+Doing 512 bit verify dsa's for 10s: 31693 512 bit DSA verify in 10.01s
+Doing 1024 bit sign dsa's for 10s: 12495 1024 bit DSA signs in 10.01s
+Doing 1024 bit verify dsa's for 10s: 10661 1024 bit DSA verify in 9.93s
+Doing 2048 bit sign dsa's for 10s: 3765 2048 bit DSA signs in 10.01s
+Doing 2048 bit verify dsa's for 10s: 3061 2048 bit DSA verify in 10.01s
+Doing 160 bit sign ecdsa's for 10s: 29328 160 bit ECDSA signs in 10.00s
+Doing 160 bit verify ecdsa's for 10s: 8273 160 bit ECDSA verify in 10.01s
+Doing 192 bit sign ecdsa's for 10s: 25522 192 bit ECDSA signs in 10.00s
+Doing 192 bit verify ecdsa's for 10s: 6729 192 bit ECDSA verify in 10.01s
+Doing 224 bit sign ecdsa's for 10s: 19243 224 bit ECDSA signs in 10.00s
+Doing 224 bit verify ecdsa's for 10s: 8693 224 bit ECDSA verify in 10.01s
+Doing 256 bit sign ecdsa's for 10s: 32460 256 bit ECDSA signs in 10.01s
+Doing 256 bit verify ecdsa's for 10s: 13877 256 bit ECDSA verify in 10.01s
+Doing 384 bit sign ecdsa's for 10s: 7547 384 bit ECDSA signs in 10.00s
+Doing 384 bit verify ecdsa's for 10s: 1890 384 bit ECDSA verify in 10.01s
+Doing 521 bit sign ecdsa's for 10s: 3366 521 bit ECDSA signs in 10.01s
+Doing 521 bit verify ecdsa's for 10s: 1928 521 bit ECDSA verify in 10.01s
+Doing 163 bit sign ecdsa's for 10s: 12040 163 bit ECDSA signs in 10.01s
+Doing 163 bit verify ecdsa's for 10s: 4157 163 bit ECDSA verify in 10.01s
+Doing 233 bit sign ecdsa's for 10s: 6084 233 bit ECDSA signs in 10.00s
+Doing 233 bit verify ecdsa's for 10s: 3236 233 bit ECDSA verify in 10.01s
+Doing 283 bit sign ecdsa's for 10s: 3958 283 bit ECDSA signs in 10.01s
+Doing 283 bit verify ecdsa's for 10s: 1787 283 bit ECDSA verify in 10.01s
+Doing 409 bit sign ecdsa's for 10s: 1701 409 bit ECDSA signs in 10.01s
+Doing 409 bit verify ecdsa's for 10s: 1014 409 bit ECDSA verify in 10.01s
+Doing 571 bit sign ecdsa's for 10s: 776 571 bit ECDSA signs in 10.00s
+Doing 571 bit verify ecdsa's for 10s: 451 571 bit ECDSA verify in 10.02s
+Doing 163 bit sign ecdsa's for 10s: 11961 163 bit ECDSA signs in 10.01s
+Doing 163 bit verify ecdsa's for 10s: 3970 163 bit ECDSA verify in 10.00s
+Doing 233 bit sign ecdsa's for 10s: 6140 233 bit ECDSA signs in 10.02s
+Doing 233 bit verify ecdsa's for 10s: 3062 233 bit ECDSA verify in 10.01s
+Doing 283 bit sign ecdsa's for 10s: 3939 283 bit ECDSA signs in 10.01s
+Doing 283 bit verify ecdsa's for 10s: 1673 283 bit ECDSA verify in 10.01s
+Doing 409 bit sign ecdsa's for 10s: 1700 409 bit ECDSA signs in 10.01s
+Doing 409 bit verify ecdsa's for 10s: 941 409 bit ECDSA verify in 10.02s
+Doing 571 bit sign ecdsa's for 10s: 776 571 bit ECDSA signs in 10.01s
+Doing 571 bit verify ecdsa's for 10s: 414 571 bit ECDSA verify in 10.03s
+Doing 160 bit  ecdh's for 10s: 9782 160-bit ECDH ops in 10.01s
+Doing 192 bit  ecdh's for 10s: 8212 192-bit ECDH ops in 10.01s
+Doing 224 bit  ecdh's for 10s: 12057 224-bit ECDH ops in 10.00s
+Doing 256 bit  ecdh's for 10s: 19348 256-bit ECDH ops in 10.01s
+Doing 384 bit  ecdh's for 10s: 2268 384-bit ECDH ops in 10.01s
+Doing 521 bit  ecdh's for 10s: 2643 521-bit ECDH ops in 10.01s
+Doing 163 bit  ecdh's for 10s: 8677 163-bit ECDH ops in 10.01s
+Doing 233 bit  ecdh's for 10s: 6648 233-bit ECDH ops in 10.01s
+Doing 283 bit  ecdh's for 10s: 3629 283-bit ECDH ops in 10.01s
+Doing 409 bit  ecdh's for 10s: 2073 409-bit ECDH ops in 10.02s
+Doing 571 bit  ecdh's for 10s: 920 571-bit ECDH ops in 10.02s
+Doing 163 bit  ecdh's for 10s: 8149 163-bit ECDH ops in 10.01s
+Doing 233 bit  ecdh's for 10s: 6317 233-bit ECDH ops in 10.01s
+Doing 283 bit  ecdh's for 10s: 3413 283-bit ECDH ops in 10.01s
+Doing 409 bit  ecdh's for 10s: 1931 409-bit ECDH ops in 10.01s
+Doing 571 bit  ecdh's for 10s: 845 571-bit ECDH ops in 10.02s
+OpenSSL 1.0.2g-fips  1 Mar 2016
+built on: reproducible build, date unspecified
+options:bn(64,64) rc4(16x,int) des(idx,cisc,16,int) aes(partial) blowfish(idx)
+compiler: cc -I. -I.. -I../include  -fPIC -DOPENSSL_PIC -DOPENSSL_THREADS -D_REENTRANT -DDSO_DLFCN -DHAVE_DLFCN_H -m64 -DL_ENDIAN -g -O2 -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -Wl,-Bsymbolic-functions -Wl,-z,relro -Wa,--noexecstack -Wall -DMD32_REG_T=int -DOPENSSL_IA32_SSE2 -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_MONT5 -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DMD5_ASM -DAES_ASM -DVPAES_ASM -DBSAES_ASM -DWHIRLPOOL_ASM -DGHASH_ASM -DECP_NISTZ256_ASM
+The 'numbers' are in 1000s of bytes per second processed.
+type             16 bytes     64 bytes    256 bytes   1024 bytes   8192 bytes
+md2                  0.00         0.00         0.00         0.00         0.00
+mdc2                 0.00         0.00         0.00         0.00         0.00
+md4              11920.58k    41659.25k   117698.39k   216217.94k   287057.48k
+md5               9532.61k    32580.46k    88805.89k   158066.90k   204226.56k
+hmac(md5)         9533.51k    32110.52k    88761.51k   157682.01k   204414.98k
+sha1             10300.28k    32011.75k    76546.39k   117259.61k   139345.92k
+rmd160            7948.74k    21641.38k    44683.35k    60840.28k    68162.90k
+rc4              89146.69k   150003.22k   187130.20k   199944.68k   204999.34k
+des cbc          21008.02k    22244.82k    22597.15k    22780.93k    22809.26k
+des ede3          8251.05k     8431.85k     8462.20k     8503.64k     8506.03k
+idea cbc             0.00         0.00         0.00         0.00         0.00
+seed cbc         25805.91k    27878.17k    28441.69k    28606.46k    28552.25k
+rc2 cbc          14568.70k    15474.28k    15698.35k    15754.24k    15719.93k
+rc5-32/12 cbc        0.00         0.00         0.00         0.00         0.00
+blowfish cbc     38779.52k    43968.66k    45408.26k    45805.23k    45992.62k
+cast cbc         34727.57k    39059.84k    40558.59k    40928.94k    40908.29k
+aes-128 cbc      21344.73k    23965.55k    24898.30k    25141.59k    25217.71k
+aes-192 cbc      18186.22k    20071.79k    20722.18k    20829.38k    20946.94k
+aes-256 cbc      15751.77k    17170.65k    17723.31k    17808.07k    17910.44k
+camellia-128 cbc    22083.37k    39454.40k    48850.16k    52253.35k    53264.38k
+camellia-192 cbc    19509.55k    31664.82k    37909.25k    39810.73k    40405.67k
+camellia-256 cbc    19500.90k    31661.91k    37907.29k    39825.75k    40276.88k
+sha256           12443.68k    27915.88k    48640.60k    59951.10k    64279.89k
+sha512            7830.61k    31405.74k    47703.21k    66540.95k    75658.58k
+whirlpool         6542.90k    14707.24k    25639.94k    31467.42k    33843.88k
+aes-128 ige      21945.77k    23440.10k    24003.75k    24125.78k    24158.21k
+aes-192 ige      18560.16k    19757.01k    20099.07k    20113.61k    20209.66k
+aes-256 ige      16043.33k    16890.54k    17251.33k    17285.53k    17369.77k
+ghash           150821.35k   296389.33k   404586.24k   443768.26k   460073.64k
+                  sign    verify    sign/s verify/s
+rsa  512 bits 0.000351s 0.000026s   2852.5  37871.8
+rsa 1024 bits 0.001185s 0.000076s    843.9  13228.6
+rsa 2048 bits 0.008750s 0.000258s    114.3   3882.9
+rsa 4096 bits 0.063481s 0.000967s     15.8   1034.5
+                  sign    verify    sign/s verify/s
+dsa  512 bits 0.000313s 0.000316s   3193.5   3166.1
+dsa 1024 bits 0.000801s 0.000931s   1248.3   1073.6
+dsa 2048 bits 0.002659s 0.003270s    376.1    305.8
+                              sign    verify    sign/s verify/s
+ 160 bit ecdsa (secp160r1)   0.0003s   0.0012s   2932.8    826.5
+ 192 bit ecdsa (nistp192)   0.0004s   0.0015s   2552.2    672.2
+ 224 bit ecdsa (nistp224)   0.0005s   0.0012s   1924.3    868.4
+ 256 bit ecdsa (nistp256)   0.0003s   0.0007s   3242.8   1386.3
+ 384 bit ecdsa (nistp384)   0.0013s   0.0053s    754.7    188.8
+ 521 bit ecdsa (nistp521)   0.0030s   0.0052s    336.3    192.6
+ 163 bit ecdsa (nistk163)   0.0008s   0.0024s   1202.8    415.3
+ 233 bit ecdsa (nistk233)   0.0016s   0.0031s    608.4    323.3
+ 283 bit ecdsa (nistk283)   0.0025s   0.0056s    395.4    178.5
+ 409 bit ecdsa (nistk409)   0.0059s   0.0099s    169.9    101.3
+ 571 bit ecdsa (nistk571)   0.0129s   0.0222s     77.6     45.0
+ 163 bit ecdsa (nistb163)   0.0008s   0.0025s   1194.9    397.0
+ 233 bit ecdsa (nistb233)   0.0016s   0.0033s    612.8    305.9
+ 283 bit ecdsa (nistb283)   0.0025s   0.0060s    393.5    167.1
+ 409 bit ecdsa (nistb409)   0.0059s   0.0106s    169.8     93.9
+ 571 bit ecdsa (nistb571)   0.0129s   0.0242s     77.5     41.3
+                              op      op/s
+ 160 bit ecdh (secp160r1)   0.0010s    977.2
+ 192 bit ecdh (nistp192)   0.0012s    820.4
+ 224 bit ecdh (nistp224)   0.0008s   1205.7
+ 256 bit ecdh (nistp256)   0.0005s   1932.9
+ 384 bit ecdh (nistp384)   0.0044s    226.6
+ 521 bit ecdh (nistp521)   0.0038s    264.0
+ 163 bit ecdh (nistk163)   0.0012s    866.8
+ 233 bit ecdh (nistk233)   0.0015s    664.1
+ 283 bit ecdh (nistk283)   0.0028s    362.5
+ 409 bit ecdh (nistk409)   0.0048s    206.9
+ 571 bit ecdh (nistk571)   0.0109s     91.8
+ 163 bit ecdh (nistb163)   0.0012s    814.1
+ 233 bit ecdh (nistb233)   0.0016s    631.1
+ 283 bit ecdh (nistb283)   0.0029s    341.0
+ 409 bit ecdh (nistb409)   0.0052s    192.9
+ 571 bit ecdh (nistb571)   0.0119s     84.3
+ricardo@minnow1604:~$
+
+#+END_EXAMPLE
