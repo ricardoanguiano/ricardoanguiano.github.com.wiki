@@ -1,5 +1,5 @@
 Raspberry Pi 1 Model B
-https://www.raspberrypi.org/products/model-b/
+- https://www.raspberrypi.org/products/model-b/
 
 OS
 ========================================================================
